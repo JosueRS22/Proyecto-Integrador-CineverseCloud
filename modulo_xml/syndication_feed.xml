@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog_feed generated="2026-12-09T18:00:00Z">
+  <movie id="M1" distributor="Aether Studios">
+    <title>Odisea Interestelar</title>
+    <year>2024</year>
+    <critic_score>8.9</critic_score>
+    <genres>
+      <genre>Sci-Fi</genre>
+      <genre>Drama</genre>
+    </genres>
+    <crew>
+      <director id="P1" award="Oscar Mejor Dirección">Elena Rostova</director>
+    </crew>
+    <technical_specs>
+      <resolution>4K-HDR</resolution>
+      <audio_tracks>
+        <track lang="en-US">Dolby Atmos</track>
+        <track lang="es-MX">DTS-HD 5.1</track>
+      </audio_tracks>
+    </technical_specs>
+  </movie>
+
+  <movie id="M2" distributor="Nova Pictures">
+    <title>Sombras Cibernéticas</title>
+    <year>2025</year>
+    <critic_score>8.2</critic_score>
+    <genres>
+      <genre>Sci-Fi</genre>
+      <genre>Thriller</genre>
+    </genres>
+    <crew>
+      <director id="P2" award="Cannes Palma de Oro">Marcus Vance</director>
+    </crew>
+    <technical_specs>
+      <resolution>4K-HDR</resolution>
+      <audio_tracks>
+        <track lang="es-MX">Dolby Digital 5.1</track>
+        <track lang="ja-JP">Stereo 2.0</track>
+      </audio_tracks>
+    </technical_specs>
+  </movie>
+
+  <movie id="M3" distributor="Aether Studios">
+    <title>Horizonte Cero</title>
+    <year>2023</year>
+    <critic_score>7.8</critic_score>
+    <genres>
+      <genre>Sci-Fi</genre>
+    </genres>
+    <crew>
+      <director id="P1" award="Oscar Mejor Dirección">Elena Rostova</director>
+    </crew>
+    <technical_specs>
+      <resolution>1080p</resolution>
+      <audio_tracks>
+        <track lang="es-MX">Stereo 2.0</track>
+      </audio_tracks>
+    </technical_specs>
+  </movie>
+
+  <movie id="M4" distributor="Vortex Media">
+    <title>El Último Algoritmo</title>
+    <year>2025</year>
+    <critic_score>7.2</critic_score>
+    <genres>
+      <genre>Sci-Fi</genre>
+      <genre>Misterio</genre>
+    </genres>
+    <crew>
+      <director id="P3">Julián Navarro</director>
+    </crew>
+    <technical_specs>
+      <resolution>4K-HDR</resolution>
+      <audio_tracks>
+        <track lang="en-US">Dolby Atmos</track>
+      </audio_tracks>
+    </technical_specs>
+  </movie>
+
+  <movie id="M5" distributor="Lumina Films">
+    <title>Nexo Silencioso</title>
+    <year>2024</year>
+    <critic_score>8.5</critic_score>
+    <genres>
+      <genre>Cyberpunk</genre>
+      <genre>Acción</genre>
+    </genres>
+    <crew>
+      <director id="P4" award="BAFTA Mejor Dirección">Kenji Takahashi</director>
+    </crew>
+    <technical_specs>
+      <resolution>4K-HDR</resolution>
+      <audio_tracks>
+        <track lang="es-MX">Dolby Atmos</track>
+        <track lang="en-US">Dolby Atmos</track>
+      </audio_tracks>
+    </technical_specs>
+  </movie>
+
+  <movie id="M6" distributor="Orion Cine">
+    <title>Ecos de Neón</title>
+    <year>2026</year>
+    <critic_score>9.1</critic_score>
+    <genres>
+      <genre>Sci-Fi</genre>
+      <genre>Cyberpunk</genre>
+    </genres>
+    <crew>
+      <director id="P5" award="León de Oro Venecia">Valeria Mendoza</director>
+    </crew>
+    <technical_specs>
+      <resolution>4K-HDR</resolution>
+      <audio_tracks>
+        <track lang="es-MX">Dolby Atmos</track>
+        <track lang="es-ES">DTS 5.1</track>
+      </audio_tracks>
+    </technical_specs>
+  </movie>
+</catalog_feed>
